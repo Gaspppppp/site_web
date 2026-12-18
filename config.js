@@ -10,7 +10,7 @@
   CONTACT_EMAIL : ton adresse de contact.
 */
 window.SITE_CONFIG = {
-  VIDEO_URL: "https://youtu.be/95xwd48XbgY",
+  VIDEO_URL: "https://youtu.be/jCWn0IwW2O0?si=4-mGECgcH7XhVeLf",
   SPONSORSHIP_PDF: "",
   CONTACT_EMAIL: ""
 };
